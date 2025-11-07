@@ -1,0 +1,5 @@
+.contact-wrapper { display:grid; grid-template-columns:1.7fr 1.3fr; gap:24px; align-items:center; }
+.contact-item { background:rgba(9,9,18,0.96); border:1px solid rgba(75,85,99,0.7); border-radius:14px; padding:9px 12px; transition:0.2s; }
+.contact-item:hover { border-color:#f97316; transform:translateY(-2px); }
+.contact-item .label { font-size:0.7rem; color:#aaa; text-transform:uppercase; }
+.contact-item .value { color:#f97316; font-size:0.85rem; }
